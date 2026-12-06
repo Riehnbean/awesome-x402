@@ -81,6 +81,9 @@ x402 is an emerging open standard from the Coinbase ecosystem focused on safer, 
 - [x402 Starter Kit – by Nader Dabit](https://github.com/dabit3/x402-starter-kit) – Simplest starter kit for building and deploying x402 APIs quickly.
 
 
+- [GeoMacro Risk Gate & Crypto-Macro Guardrail](https://geomacro.live) - Live x402 v2 pre-execution geopolitical, macro/FX, critical-minerals, and DeFi/Polymarket risk guardrail across 110+ countries on Base, Polygon, Arc, and X Layer ([GitHub](https://github.com/blocknine0/geomacro)).
+
+
 ### Security & Ops
 - [x402 Whitepaper – Security Section](https://www.x402.org/x402-whitepaper.pdf)
 - [x402 FAQ – Security](https://docs.cdp.coinbase.com/x402/support/faq#security)
