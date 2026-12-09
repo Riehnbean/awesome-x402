@@ -28,6 +28,8 @@ x402 is an emerging open standard from the Coinbase ecosystem focused on safer, 
 - [Cloudflare Announcement of the x402 Foundation](https://blog.cloudflare.com/x402/)
 
 ### Ecosystem
+
+- [OLEG x402 Verification & Security Audit Tools](https://x402.fored.id) — 89 pay-per-call Base USDC x402 v2 security, DNS/TLS, Solidity ERC-4626/proxy, DeFi TVL, IAM/K8s, and supply-chain audit endpoints plus Streamable HTTP MCP (`/mcp`). ([GitHub](https://github.com/foredstudio/oleg-x402-tools))
 - [AgentStatus](https://github.com/EvanRMora/agentstatus) - Heartbeat and cron monitoring API for AI agents with x402 micropayments, MCP tools, and multi-channel alerts.
 - [x402Scan](https://x402scan.com/) - Analytics and overview of the x402 ecosystem.
 - [AgentZone](https://agentzone.fun/) - Unified explorer for trustless AI agents, combining ERC-8004 identity, x402 payment history, reputation signals, and live service status across Base and Arbitrum.
